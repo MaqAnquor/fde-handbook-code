@@ -111,6 +111,9 @@ GPU-dependent notebook has a free-Colab path. Newer NVIDIA cards
 DRM-free. 180 chapters · 13 modules · 7 reading paths · this portfolio as the
 running thread.
 
+**[Google Play Books](https://play.google.com/store/books/details?id=66IMEgAAQBAJ)**
+— priced by country, with a free sample.
+
 **[fde-handbook.adsit.work](https://fde-handbook.adsit.work)** — a free
 two-chapter preview, and the EPUB + PDF bundle direct ($29).
 
