@@ -112,7 +112,11 @@ DRM-free. 180 chapters · 13 modules · 7 reading paths · this portfolio as the
 running thread.
 
 **[fde-handbook.adsit.work](https://fde-handbook.adsit.work)** — a free
-two-chapter preview, and the EPUB + PDF bundle direct (coming shortly).
+two-chapter preview, and the EPUB + PDF bundle direct ($29).
+
+**[Free guide: Six Weeks Inside a Client](https://adsit.work/forward-deployed-engineer-handbook)**
+— the FilmiBox engagement from Ch 086–093c, week by week, with a ten-page PDF.
+No email needed.
 
 ## Questions & feedback
 
